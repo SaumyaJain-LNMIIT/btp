@@ -5,10 +5,10 @@
 # --- Dataset ---
 dataset:
   name: "urbansound8k"
-  data_home: "data/raw_audio"            # soundata download location
-  processed_dir: "data/processed_features"
+  data_home: "C:/Users/Priyanshu.Priyanshu_PC/Desktop/BTP/btp/audio_drift_detection/data/raw_audio"
+  processed_dir: "C:/Users/Priyanshu.Priyanshu_PC/Desktop/BTP/btp/audio_drift_detection/data/processed_features"
   sample_rate: 22050
-  max_duration: 4.0                       # seconds – pad/truncate
+  max_duration: 4.0
 
 # --- Feature Extraction ---
 features:
@@ -40,7 +40,7 @@ students:
 drift:
   alpha: 0.7                              # weight for mean reconstruction loss
   beta: 0.3                               # weight for ensemble variance
-  adwin_delta: 0.002                      # ADWIN sensitivity
+  adwin_delta: 0.05                       # ADWIN sensitivity
   noise_sigma: 0.0                        # optional Gaussian noise for privacy
 
 # --- Streaming ---
